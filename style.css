@@ -1,0 +1,33 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+body{
+    background: linear-gradient(to bottom,#fdfbfb,#ebedee);
+}
+header{
+    background: #ff6b81;
+    color: white;
+    padding: 20px 0;
+}
+.title{
+    font-size: 18px;
+    margin: 0;
+}
+.nav-links{
+    list-style: none;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+.nav-links a{
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+main{
+    padding: 40px 20px;
+}
